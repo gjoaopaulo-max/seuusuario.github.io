@@ -1,0 +1,168 @@
+<!-- Repositório pronto para GitHub Pages: "emagreca-em-30-dias" -->
+
+# Estrutura do repositório
+
+```
+emagreca-em-30-dias/
+├─ index.html
+├─ README.md
+├─ assets/
+│  ├─ images/
+│  │  ├─ cover.jpg        <-- substitua pelas imagens geradas
+│  │  ├─ banner.jpg
+│  │  └─ icons/ (opcional)
+│  └─ css/
+│     └─ styles.css
+└─ LICENSE
+```
+
+---
+
+## index.html (página de vendas pronta para GitHub Pages)
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emagreça em 30 Dias — Ebook</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Emagreça em 30 Dias</h1>
+      <p class="subtitle">O guia prático para transformar corpo e autoestima — sem complicação.</p>
+      <a class="cta" href="#compra">Quero meu Ebook</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="card">
+      <h2>Sobre o Ebook</h2>
+      <p>O <strong>Emagreça em 30 Dias</strong> é um passo a passo simples com cardápios, treinos rápidos e técnicas para controlar a compulsão. Ideal para quem tem rotina corrida e quer resultados reais.</p>
+    </section>
+
+    <section id="beneficios" class="grid">
+      <article class="item">
+        <h3>Plano de 30 dias</h3>
+        <p>Roteiro diário para criar hábitos que geram perda de medidas.</p>
+      </article>
+      <article class="item">
+        <h3>Cardápios fáceis</h3>
+        <p>Refeições com alimentos acessíveis e preparação rápida.</p>
+      </article>
+      <article class="item">
+        <h3>Treinos em casa</h3>
+        <p>Exercícios curtos, sem equipamentos.</p>
+      </article>
+      <article class="item">
+        <h3>Controle emocional</h3>
+        <p>Técnicas para evitar recaídas e manter o foco.</p>
+      </article>
+    </section>
+
+    <section id="conteudo" class="card">
+      <h2>O que você recebe</h2>
+      <ul>
+        <li>eBook PDF com o plano completo de 30 dias</li>
+        <li>Cardápios semanais e listas de compras</li>
+        <li>Treinos descritos passo a passo</li>
+        <li>Checklist diário e plano de metas</li>
+      </ul>
+    </section>
+
+    <section id="depoimentos" class="card">
+      <h2>Depoimentos</h2>
+      <p>"Em 3 semanas já vi diferença nas roupas e na energia." — Ana</p>
+      <p>"A linguagem é direta e fácil de aplicar no dia a dia." — João</p>
+    </section>
+
+    <section id="oferta" class="card">
+      <h2>Oferta Especial</h2>
+      <p>Adquira agora por <strong>R$39,90</strong> e receba 2 bônus exclusivos:</p>
+      <ol>
+        <li>Checklist em PDF</li>
+        <li>Vídeo com mini-treino de 12 minutos</li>
+      </ol>
+      <div class="buy" id="compra">
+        <a class="btn-buy" href="#">Comprar Agora</a>
+        <p class="guarantee">Garantia de 7 dias — reembolso total se não ficar satisfeito.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="card">
+      <h2>Perguntas Frequentes</h2>
+      <details>
+        <summary>Este eBook é adequado para iniciantes?</summary>
+        <p>Sim — o conteúdo foi pensado para iniciantes e pessoas com experiência.</p>
+      </details>
+      <details>
+        <summary>Preciso comprar suplementos?</summary>
+        <p>Não. O plano funciona sem necessidade de suplementos.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Emagreça em 30 Dias — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+```
+
+---
+
+## assets/css/styles.css (estilo sugerido)
+
+```css
+:root{--accent:#ff6a00;--bg:#f7f7f7;--card:#fff}
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;margin:0;background:var(--bg);color:#222}
+.container{max-width:960px;margin:0 auto;padding:24px}
+.hero{background:linear-gradient(135deg,var(--accent),#ffb300);color:#fff;padding:80px 0;text-align:center}
+.hero h1{font-size:36px;margin:0}
+.hero .subtitle{margin-top:8px;font-size:18px}
+.cta,.btn-buy{background:#000;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:16px}
+.card{background:var(--card);padding:24px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06);margin:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.item h3{margin:0 0 8px}
+.buy{text-align:center}
+.guarantee{font-size:13px;color:#555;margin-top:12px}
+.footer{background:#111;color:#fff;padding:20px;text-align:center}
+```
+
+---
+
+## README.md (instruções rápidas de deploy)
+
+```
+# Emagreça em 30 Dias
+
+Pasta pronta para publicar com GitHub Pages.
+
+Como publicar:
+1. Crie um repositório no GitHub com o nome `seu-usuario.github.io` (ou qualquer repositório e ative GitHub Pages nas configurações).
+2. Faça `git push` desses arquivos para a branch `main` (ou `gh-pages` se configurar assim).
+3. Aguarde alguns minutos e acesse `https://seu-usuario.github.io/`.
+
+Substitua as imagens em `assets/images/` e, se quiser, edite `index.html` com seu link de pagamento (Hotmart, PayPal, Gumroad etc.).
+```
+
+---
+
+## Próximos passos que posso fazer pra você
+
+- Gerar as imagens (capa do eBook, banner, ícones) e fornecer arquivos prontos para colocar em `assets/images/`.
+- Inserir um formulário de captura de e-mails (ex.: Mailchimp/ConvertKit) ou botão de pagamento com link.
+- Gerar um arquivo ZIP com essa estrutura para download.
+
+> Abra este documento e copie os arquivos `index.html` e `assets/css/styles.css` para o seu repositório no GitHub.
+
+
+<!-- Fim do documento -->
